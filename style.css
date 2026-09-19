@@ -1,6 +1,4 @@
-body {background-color: lightblue;}
-.content-card {background-color: white ;}
-#main-title{color: navy;}
+
 /* Makes sizing easier */
 * {
     box-sizing: border-box;
@@ -232,4 +230,21 @@ button:focus {
         height: auto;
     }
 
+}
+/* Dark mode */
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .content-card {
+    background-color: #1f1f1f;
+    color: #ffffff;
+}
+
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode li {
+    color: #ffffff;
 }
